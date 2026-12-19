@@ -111,6 +111,23 @@ def main():
                 parsed=(daily(root) or daily_rss(items)) if name=="seven_day" else []
                 if not items and not parsed and not txt(root,"description","forecast","weather","warning"):raise ValueError("unrecognized XML schema")
                 if name=="seven_day" and parsed:records,received=parsed,stamp
+                if name=="forecast" and items and records:
+                    # Official RSS contains daily dated prose with humidity and wind.
+                    # Merge only into an exactly matching official XML forecast date.
+                    body=" ".join(x.get("description","") for x in items)
+                    for segment in re.split(r"預測於\s*",body)[1:]:
+                        day=date(segment)
+                        if not day:continue
+                        humidity=re.search(r"相對濕度介乎百分之\s*(\d+)\s*至\s*(\d+)",segment)
+                        wind=re.search(r"(吹[^。]{2,90}風(?:及有陣風)?。)",segment)
+                        for rec in records:
+                            if rec["date"]!=day:continue
+                            if humidity:
+                                aa,bb=map(int,humidity.groups())
+                                if 0<=aa<=bb<=100:
+                                    rec["humidityLow"],rec["humidityHigh"]=aa,bb
+                            if wind:rec["wind"]=wind.group(1)
+
                 feeds[name]={"url":final,"receivedAt":stamp,"rss":items[:12],"text":txt(root,"description","forecast","weather","warning")[:10000]}
                 diagnostics.append({"feed":name,"status":"ok" if parsed or name!="seven_day" else "text_only","records":len(parsed) if name=="seven_day" else len(items),"bytes":size,"url":final})
                 break
