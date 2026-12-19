@@ -1,16 +1,16 @@
 {
   "version": "0.1.0",
-  "checkedAt": "2026-12-19T13:05:54+00:00",
-  "daysReceivedAt": "2026-12-19T13:05:54+00:00",
+  "checkedAt": "2026-12-19T13:08:00+00:00",
+  "daysReceivedAt": "2026-12-19T13:08:00+00:00",
   "days": [
     {
       "date": "2026-12-20",
       "low": 8,
       "high": 13,
-      "humidityLow": null,
-      "humidityHigh": null,
+      "humidityLow": 55,
+      "humidityHigh": 90,
       "description": "天氣寒冷。多雲，後轉天晴。吹5至6級偏北風及有陣風。",
-      "wind": "",
+      "wind": "吹5至6級偏北風及有陣風。",
       "weatherCode": "02"
     },
     {
@@ -77,13 +77,13 @@
   "feeds": {
     "seven_day": {
       "url": "https://xml.dsmg.gov.mo/c_7daysforecast.xml",
-      "receivedAt": "2026-12-19T13:05:54+00:00",
+      "receivedAt": "2026-12-19T13:08:00+00:00",
       "rss": [],
       "text": ""
     },
     "forecast": {
       "url": "https://rss.dsmg.gov.mo/c_WForecast_rss.xml",
-      "receivedAt": "2026-12-19T13:05:54+00:00",
+      "receivedAt": "2026-12-19T13:08:00+00:00",
       "rss": [
         {
           "title": "澳門於 2026-12-19 18:43 發出之天氣預報",
@@ -95,7 +95,7 @@
     },
     "warnings": {
       "url": "https://rss.dsmg.gov.mo/c_WSignal_rss.xml",
-      "receivedAt": "2026-12-19T13:05:54+00:00",
+      "receivedAt": "2026-12-19T13:08:00+00:00",
       "rss": [
         {
           "title": "澳門於2026年12月19日18時10分發出之天氣警告",
@@ -107,7 +107,7 @@
     },
     "temperature_alert": {
       "url": "https://rss.dsmg.gov.mo/c_temperatureAlert_rss.xml",
-      "receivedAt": "2026-12-19T13:05:54+00:00",
+      "receivedAt": "2026-12-19T13:08:00+00:00",
       "rss": [
         {
           "title": "黃色低溫提示",
@@ -119,7 +119,7 @@
     },
     "temperature_drop": {
       "url": "https://rss.dsmg.gov.mo/c_tempDropAlert_rss.xml",
-      "receivedAt": "2026-12-19T13:05:54+00:00",
+      "receivedAt": "2026-12-19T13:08:00+00:00",
       "rss": [
         {
           "title": "no data",
