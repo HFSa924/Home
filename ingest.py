@@ -12,6 +12,7 @@ HERE=Path(__file__).resolve().parent
 TARGET=HERE/"data"/"latest.json"
 SOURCES={
 "seven_day":["https://xml.dsmg.gov.mo/c_7daysforecast.xml","https://xml.smg.gov.mo/c_7daysforecast.xml","https://rss.smg.gov.mo/c_WForecast7days_rss.xml"],
+"seven_day_bulletin":["https://rss.smg.gov.mo/c_WForecast7days_rss.xml"],
 "forecast":["https://rss.smg.gov.mo/c_WForecast_rss.xml","https://xml.smg.gov.mo/c_forecast.xml"],
 "warnings":["https://rss.smg.gov.mo/c_WSignal_rss.xml"],
 "temperature_alert":["https://rss.smg.gov.mo/c_temperatureAlert_rss.xml"],
@@ -111,7 +112,7 @@ def main():
                 parsed=(daily(root) or daily_rss(items)) if name=="seven_day" else []
                 if not items and not parsed and not txt(root,"description","forecast","weather","warning"):raise ValueError("unrecognized XML schema")
                 if name=="seven_day" and parsed:records,received=parsed,stamp
-                if name=="forecast" and items and records:
+                if name in ("forecast","seven_day_bulletin") and items and records:
                     # Official RSS contains daily dated prose with humidity and wind.
                     # Merge only into an exactly matching official XML forecast date.
                     body=" ".join(x.get("description","") for x in items)
