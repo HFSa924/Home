@@ -1,10 +1,171 @@
 {
   "version": "0.1.0",
-  "checkedAt": null,
-  "daysReceivedAt": null,
-  "days": [],
-  "feeds": {},
-  "diagnostics": [],
-  "prototype": true,
-  "source": "DSMG Macao"
+  "checkedAt": "2026-12-19T13:05:54+00:00",
+  "daysReceivedAt": "2026-12-19T13:05:54+00:00",
+  "days": [
+    {
+      "date": "2026-12-20",
+      "low": 8,
+      "high": 13,
+      "humidityLow": null,
+      "humidityHigh": null,
+      "description": "天氣寒冷。多雲，後轉天晴。吹5至6級偏北風及有陣風。",
+      "wind": "",
+      "weatherCode": "02"
+    },
+    {
+      "date": "2026-12-21",
+      "low": 8,
+      "high": 14,
+      "humidityLow": null,
+      "humidityHigh": null,
+      "description": "天氣寒冷。大致天晴。吹4至5級偏北風及有陣風。",
+      "wind": "",
+      "weatherCode": "01"
+    },
+    {
+      "date": "2026-12-22",
+      "low": 11,
+      "high": 18,
+      "humidityLow": null,
+      "humidityHigh": null,
+      "description": "天氣寒冷。多雲，部份時間有陽光。吹3至4級北至東北風。",
+      "wind": "",
+      "weatherCode": "02"
+    },
+    {
+      "date": "2026-12-23",
+      "low": 15,
+      "high": 21,
+      "humidityLow": null,
+      "humidityHigh": null,
+      "description": "多雲，短暫時間有陽光。吹2至4級北至東北風。",
+      "wind": "",
+      "weatherCode": "02"
+    },
+    {
+      "date": "2026-12-24",
+      "low": 16,
+      "high": 21,
+      "humidityLow": null,
+      "humidityHigh": null,
+      "description": "多雲，短暫時間有陽光。吹2至4級北至東北風。",
+      "wind": "",
+      "weatherCode": "02"
+    },
+    {
+      "date": "2026-12-25",
+      "low": 13,
+      "high": 18,
+      "humidityLow": null,
+      "humidityHigh": null,
+      "description": "氣溫下降。多雲，短暫時間有陽光。有幾陣雨。吹4至5級偏北風及有陣風。",
+      "wind": "",
+      "weatherCode": "28"
+    },
+    {
+      "date": "2026-12-26",
+      "low": 11,
+      "high": 16,
+      "humidityLow": null,
+      "humidityHigh": null,
+      "description": "天氣寒冷。天晴，部份時間多雲。吹3至5級偏北風及有陣風。",
+      "wind": "",
+      "weatherCode": "02"
+    }
+  ],
+  "feeds": {
+    "seven_day": {
+      "url": "https://xml.dsmg.gov.mo/c_7daysforecast.xml",
+      "receivedAt": "2026-12-19T13:05:54+00:00",
+      "rss": [],
+      "text": ""
+    },
+    "forecast": {
+      "url": "https://rss.dsmg.gov.mo/c_WForecast_rss.xml",
+      "receivedAt": "2026-12-19T13:05:54+00:00",
+      "rss": [
+        {
+          "title": "澳門於 2026-12-19 18:43 發出之天氣預報",
+          "link": "http://www.dsmg.gov.mo",
+          "description": "預測於 2026-12-19 氣溫下降。 天氣寒冷。 多雲。 有幾陣雨。 吹5至6級偏北風及有陣風。 預測於 2026-12-20 天氣寒冷。 多雲，後轉天晴。 吹5至6級偏北風及有陣風。 氣溫約為攝氏8至13度。 相對濕度介乎百分之55至90之間。 預測最高紫外線指數約為 5，級別屬於中等。"
+        }
+      ],
+      "text": "澳門天氣預報"
+    },
+    "warnings": {
+      "url": "https://rss.dsmg.gov.mo/c_WSignal_rss.xml",
+      "receivedAt": "2026-12-19T13:05:54+00:00",
+      "rss": [
+        {
+          "title": "澳門於2026年12月19日18時10分發出之天氣警告",
+          "link": "https://www.dsmg.gov.mo",
+          "description": "警告類型 最近更新時間 內容 熱帶氣旋 2026-09-03 23:00 現時並沒有熱帶氣旋信號。 暴雨 2026-12-13 08:25 現時沒有暴雨警告信號。 強烈季候風 2026-12-19 18:10 強烈季候風(即黑球)信號於 2026年12月19日18時10分發出。 現時跨海大橋風力間中達到強風程度及有陣風，呼籲大橋使用者注意安全，電單車駕駛者請使用西灣大橋或澳門大橋電單車專道進行往返。 雷暴 2026-12-09 10:40 現時沒有雷暴警告信號。 風暴潮 2025-10-05 13:00 現時沒有風暴潮警告。 海嘯 2023-01-17 12:27 現時沒有海嘯警告信號。"
+        }
+      ],
+      "text": "澳門天氣警告"
+    },
+    "temperature_alert": {
+      "url": "https://rss.dsmg.gov.mo/c_temperatureAlert_rss.xml",
+      "receivedAt": "2026-12-19T13:05:54+00:00",
+      "rss": [
+        {
+          "title": "黃色低溫提示",
+          "link": "https://www.dsmg.gov.mo",
+          "description": "預料本澳未來數日天氣持續寒冷，市民尤其是長者、幼兒及長期病患者應適當添衣，注意保暖。 (於 2026年12月19日17時10分 更新)"
+        }
+      ],
+      "text": "冷暖天氣提示"
+    },
+    "temperature_drop": {
+      "url": "https://rss.dsmg.gov.mo/c_tempDropAlert_rss.xml",
+      "receivedAt": "2026-12-19T13:05:54+00:00",
+      "rss": [
+        {
+          "title": "no data",
+          "link": "https://www.dsmg.gov.mo"
+        }
+      ],
+      "text": "降溫提示"
+    }
+  },
+  "diagnostics": [
+    {
+      "feed": "seven_day",
+      "status": "ok",
+      "records": 7,
+      "bytes": 7250,
+      "url": "https://xml.dsmg.gov.mo/c_7daysforecast.xml"
+    },
+    {
+      "feed": "forecast",
+      "status": "ok",
+      "records": 1,
+      "bytes": 985,
+      "url": "https://rss.dsmg.gov.mo/c_WForecast_rss.xml"
+    },
+    {
+      "feed": "warnings",
+      "status": "ok",
+      "records": 1,
+      "bytes": 2114,
+      "url": "https://rss.dsmg.gov.mo/c_WSignal_rss.xml"
+    },
+    {
+      "feed": "temperature_alert",
+      "status": "ok",
+      "records": 1,
+      "bytes": 866,
+      "url": "https://rss.dsmg.gov.mo/c_temperatureAlert_rss.xml"
+    },
+    {
+      "feed": "temperature_drop",
+      "status": "ok",
+      "records": 1,
+      "bytes": 505,
+      "url": "https://rss.dsmg.gov.mo/c_tempDropAlert_rss.xml"
+    }
+  ],
+  "source": "Macao DSMG",
+  "prototype": true
 }
